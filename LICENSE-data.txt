@@ -17,8 +17,7 @@ commercially, provided that you give appropriate credit by citing:
   International Review of Financial Analysis.
 
 The MATLAB code in this repository is licensed separately under the MIT
-License (see the LICENSE file). Third-party data referenced in
-data_sources.pdf remain the property of their original providers and are
+License (see the LICENSE file). Third-party data remain the property of their original providers and are
 NOT covered by this license.
 
 The full CC BY 4.0 legal code follows below; it is also available at
