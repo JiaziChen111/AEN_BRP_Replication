@@ -77,7 +77,7 @@
 
 ## 7. License and data terms
 
-Code is released under the MIT License; derived data are released under CC BY 4.0 (LICENSE-data.txt).
+Code is released under the MIT License.
 
 Third-party data are provided by their original authors' websites and retain their original terms of use. Some utility functions in `functions/` were collected from public sources and credit their original authors in the header comments.
 
