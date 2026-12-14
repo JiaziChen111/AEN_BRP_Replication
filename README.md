@@ -19,7 +19,7 @@
 
 ## 3. Run order
 
-**Step 1:** following the URLs in data_sources.pdf, download all external data into `Code/Main_Analysis/data/` and `Code/Appendix/data/` (Fama-Bliss data require a CRSP subscription).
+**Step 1:** following the URLs in the paper, download all external data into `Code/Main_Analysis/data/` and `Code/Appendix/data/` (Fama-Bliss data require a CRSP subscription).
 
 **Step 2:** run `yield_data_process_lw.m` / `_gsw.m` / `_fb.m` and `construct_CPo.m` to build the `US_regrVar_*.mat` and CPo factor .mat input files.
 
