@@ -1,0 +1,9 @@
+function [delta0,delta1,epsilon,sigma_epsilon_sq]=ols(XX,shortrate);
+t = size(XX,2);
+XX1 = shortrate';
+XX0 = [ones(1,size(XX,2));XX];
+DELTA = (XX1*XX0')/(XX0*XX0');
+delta0 = DELTA(:,1);
+delta1 = DELTA(:,2:end);
+epsilon = XX1 - DELTA*XX0;
+sigma_epsilon_sq = epsilon*epsilon'/(t-1);
