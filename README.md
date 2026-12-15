@@ -7,7 +7,7 @@
 | Paper title | Treasury Bond Excess Return Predictability: The Role of an Aligned Economic Narratives Index |
 | Authors | Jiazi Chen, Zhiwu Hong |
 | Journal | International Review of Financial Analysis |
-| Recommended citation | Please cite Chen and Hong (2026, International Review of Financial Analysis) when using the AEN index or these codes. |
+| Recommended citation | Please cite Chen and Hong (2026, International Review of Financial Analysis, DOI: 10.1016/j.irfa.2026.105576) when using the AEN index or these codes. |
 
 ## 2. Environment
 
