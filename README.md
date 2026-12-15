@@ -81,4 +81,8 @@ Code is released under the MIT License，derived data are released under CC BY 4
 
 Third-party data are provided by their original authors' websites and retain their original terms of use. Some utility functions in `functions/` were collected from public sources and credit their original authors in the header comments.
 
-The Fama-Bliss (1987) data are CRSP subscription data and are not included in this package.
+**Fama–Bliss (1987) data (CRSP subscription).** The Fama–Bliss discount-bond prices/yields are CRSP subscription data and are **not included** in this package:
+
+- `Code/Main_Analysis/data/FB_monthly.xlsx` is a placeholder template that contains only the date column and the 1Y–5Y maturity headers; the yield entries are left blank.
+- `Code/Main_Analysis/data/US_regrVar_1961M6_2019M10_FB.mat` stores only the derived 12-month excess returns (2Y–5Y) computed from the original FB data; the underlying prices/yields cannot be recovered from this file.
+- To reproduce the FB-curve columns from scratch, obtain the Fama–Bliss data through a CRSP subscription, fill the yields into `FB_monthly.xlsx`, and then run `yield_data_process_fb.m`. Without CRSP access, the FB columns in Table 9 can only be verified against the pre-computed `.mat` file shipped with this package.
